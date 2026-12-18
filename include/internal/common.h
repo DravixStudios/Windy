@@ -27,4 +27,6 @@ namespace Windy::internal
 
 	template<typename K, typename V>
 	using HashMap = std::unordered_map<K, V>;
+
+	using String = std::string;
 } // namesapce Windy::internal
